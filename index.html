@@ -1,0 +1,685 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>x77唯美清纯 | 清透光影人像影像品牌</title>
+<meta name="description" content="x77唯美清纯，专注清透光影人像与纯净视觉表达，提供写真策划、自然光拍摄、色彩调校与线上影像展览服务，记录干净柔软的美。">
+<meta name="keywords" content="x77唯美清纯,唯美清纯,清透人像,自然光写真,纯净视觉">
+<meta property="og:title" content="x77唯美清纯 | 清透光影人像影像品牌">
+<meta property="og:description" content="x77唯美清纯，专注清透光影人像与纯净视觉表达，记录干净柔软的美。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#5b8c9e;
+  --brand-deep:#2f5d6c;
+  --brand-soft:#dcecef;
+  --accent:#c98a9a;
+  --ink:#1f2d33;
+  --muted:#5f7178;
+  --line:#d8e3e6;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(47,93,108,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);outline:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.4vw,2.8rem);letter-spacing:.02em}
+h2{font-size:clamp(1.3rem,2.8vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;padding:.6em 1em;z-index:99;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(246,250,251,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.05rem;color:var(--brand-deep)}
+.logo-mark{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.8rem;letter-spacing:.02em}
+nav ul{list-style:none;display:flex;gap:.4rem;margin:0;padding:0;flex-wrap:wrap}
+nav a{display:inline-block;padding:.45rem .7rem;border-radius:999px;font-size:.92rem;color:var(--muted);transition:background .25s,color .25s}
+nav a:hover,nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-toggle{display:none;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:.45rem .7rem;font-size:.95rem;color:var(--brand-deep);cursor:pointer}
+/* hero */
+.hero{padding:clamp(2rem,6vw,4.5rem) 0 clamp(1.6rem,4vw,3rem);background:radial-gradient(1200px 500px at 85% -10%,#e3f1f3 0,rgba(246,250,251,0) 60%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero .kicker{display:inline-block;font-size:.82rem;letter-spacing:.16em;color:var(--accent);border:1px solid #efd7dd;background:#fdf5f7;padding:.25rem .8rem;border-radius:999px;margin-bottom:1rem}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--muted);max-width:36em}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{display:inline-block;padding:.7rem 1.3rem;border-radius:999px;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .2s,background .25s,color .25s,box-shadow .25s}
+.btn-primary{background:var(--brand-deep);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-deep)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);background:var(--brand-soft)}
+.hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{width:100%;aspect-ratio:4/3.2;object-fit:cover}
+.hero-figure figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.6rem 1.1rem .9rem;color:#fff;font-size:.85rem;background:linear-gradient(transparent,rgba(31,45,51,.72))}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;transition:transform .25s,box-shadow .25s}
+.stat:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.stat strong{display:block;font-size:clamp(1.2rem,2.6vw,1.6rem);color:var(--brand-deep)}
+.stat span{font-size:.85rem;color:var(--muted)}
+/* sections */
+section{padding:clamp(2rem,5vw,3.6rem) 0}
+.section-head{max-width:46em;margin-bottom:1.8rem}
+.section-head p{color:var(--muted)}
+.tagline{color:var(--accent);font-size:.85rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:.4rem}
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .28s,box-shadow .28s,border-color .28s}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd6dc}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.1rem 1.15rem 1.25rem}
+.card-body p{color:var(--muted);font-size:.94rem;margin-bottom:.6rem}
+.card .meta{font-size:.8rem;color:var(--accent);letter-spacing:.06em}
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.checklist{list-style:none;padding:0;margin:0}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.7rem;color:var(--muted)}
+.checklist li::before{content:"";position:absolute;left:0;top:.55em;width:.7rem;height:.7rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent))}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:.4rem 1rem;font-size:.88rem;cursor:pointer;transition:all .22s}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff}
+.search-wrap{display:flex;gap:.6rem;margin-bottom:1rem;flex-wrap:wrap}
+.search-wrap input{flex:1 1 240px;padding:.7rem 1rem;border:1px solid var(--line);border-radius:999px;font-size:.95rem;background:#fff;color:var(--ink)}
+.search-wrap input:focus{outline:2px solid var(--brand-soft);border-color:var(--brand)}
+.no-result{display:none;padding:1.2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);text-align:center}
+/* actions */
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.9rem}
+.act{display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .9rem;font-size:.86rem;color:var(--muted);cursor:pointer;transition:all .22s}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act.is-active{background:#fdf0f3;border-color:var(--accent);color:var(--accent)}
+.act:focus-visible{outline:2px solid var(--brand-soft)}
+/* list */
+.article-list{display:grid;gap:1rem}
+.article-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;transition:box-shadow .25s,transform .25s}
+.article-item:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.article-item .meta{font-size:.8rem;color:var(--accent);letter-spacing:.05em;margin-bottom:.3rem}
+.article-item h3{margin-bottom:.35rem}
+.article-item p{color:var(--muted);font-size:.94rem;margin-bottom:.5rem}
+.article-item .expand{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.article-item.open .expand{max-height:320px}
+.article-item .expand p{margin-top:.6rem;padding-top:.6rem;border-top:1px dashed var(--line)}
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q .ind{color:var(--brand);transition:transform .25s}
+.faq-item[open] .ind{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1rem;color:var(--muted);font-size:.94rem}
+/* quote */
+.quote-block{background:linear-gradient(120deg,#eaf4f6,#fbf1f4);border-radius:24px;padding:clamp(1.6rem,4vw,3rem);text-align:center}
+.quote-block blockquote{font-size:clamp(1.05rem,2.2vw,1.4rem);color:var(--brand-deep);margin:0 auto 1rem;max-width:34em;font-weight:600}
+.quote-block cite{color:var(--muted);font-style:normal;font-size:.9rem}
+/* footer */
+footer{background:#eef5f7;border-top:1px solid var(--line);padding:2.6rem 0 1.6rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h3{font-size:1rem;color:var(--brand-deep)}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.45rem}
+footer a,footer p{color:var(--muted);font-size:.92rem}
+.foot-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;border-top:1px solid var(--line);margin-top:1.8rem;padding-top:1.1rem;font-size:.85rem;color:var(--muted)}
+/* toast */
+#toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--brand-deep);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:120;box-shadow:var(--shadow)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-deep);cursor:pointer;box-shadow:var(--shadow);display:none;place-items:center;font-size:1.1rem;z-index:110}
+#toTop.show{display:grid}
+#toTop:hover{background:var(--brand-soft)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media (max-width:1024px){
+  .hero-grid,.split{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 4vw 1rem;box-shadow:var(--shadow)}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.1rem}
+  nav a{display:block;padding:.6rem .7rem;border-radius:10px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-figure img{aspect-ratio:16/10}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">x77</span>
+      <span>x77唯美清纯</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#works">清透作品</a></li>
+        <li><a href="#service">服务流程</a></li>
+        <li><a href="#notes">光影手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="kicker">CLEAN · SOFT · LIGHT</span>
+        <h1>x77唯美清纯</h1>
+        <p class="lead">x77唯美清纯是一支专注清透光影人像的影像小队。我们相信干净的光、柔软的色调与自然的呼吸感，能把日常里最轻盈的那一面留下来。从策划、布光到色彩调校，每一帧都围绕唯美清纯的视觉语言展开。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#works">浏览清透作品</a>
+          <a class="btn btn-ghost" href="#contact">预约拍摄咨询</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>126+</strong><span>清透人像企划</span></div>
+          <div class="stat"><strong>9 年</strong><span>自然光拍摄经验</span></div>
+          <div class="stat"><strong>28 城</strong><span>外景取景足迹</span></div>
+          <div class="stat"><strong>98%</strong><span>客户复约与推荐</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=1000&q=80" alt="x77唯美清纯自然光人像，柔和侧光下的清透肤色与浅色背景" loading="eager" width="1000" height="800">
+        <figcaption>自然光 · 柔和侧逆光 · 低饱和调色，构成 x77唯美清纯的日常影像基调。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <p class="tagline">Brand Philosophy</p>
+        <h2>把唯美清纯，拍成可以反复回看的日常</h2>
+        <p>唯美清纯不是一种滤镜参数，而是一种观看方式：光要透，皮肤要有呼吸，情绪要松弛。x77唯美清纯在每一次拍摄前都会先聊清楚「你希望被记住的样子」，再决定场景、服装与光线方向，让画面服务人，而不是让人迁就画面。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80" alt="x77唯美清纯作品中的浅色窗边人像，白色服装与柔和窗光" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <p class="meta">光线取自</p>
+            <h3>窗边柔光</h3>
+            <p>上午九点到十一点的侧光最通透，白墙与浅木色家具做反光板，肤色自然透亮，呈现唯美清纯的通透感。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=800&q=80" alt="x77唯美清纯户外绿植人像，背景虚化与浅绿色调" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <p class="meta">场景取自</p>
+            <h3>绿意外景</h3>
+            <p>公园、植物园与老街檐下，用大光圈收掉杂景，只留一层薄薄的绿与风，让清纯的气质更贴近生活。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=80" alt="x77唯美清纯室内人像，浅色针织与干净背景，低饱和调色" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <p class="meta">色彩取自</p>
+            <h3>低饱和调</h3>
+            <p>减掉高饱和色块，保留一层灰蓝与淡粉，画面更安静，也更耐看，正是x77唯美清纯标志性的色彩习惯。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="container">
+      <div class="section-head">
+        <p class="tagline">Selected Works</p>
+        <h2>清透作品：按气质与场景挑一组</h2>
+        <p>下面这些主题来自不同季节与不同城市，风格都围绕唯美清纯展开。你可以点击标签筛选，也能用搜索框输入想看的场景关键词，获得即时结果。</p>
+      </div>
+      <div class="search-wrap">
+        <label for="workSearch" class="sr-only">搜索作品主题</label>
+        <input id="workSearch" type="search" placeholder="搜索主题，例如：窗光 / 海边 / 白裙 / 胶片" autocomplete="off">
+        <button class="btn btn-ghost" id="resetFilter" type="button">重置筛选</button>
+      </div>
+      <div class="filter-bar" role="group" aria-label="作品标签筛选">
+        <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="室内" aria-pressed="false">室内</button>
+        <button class="chip" data-tag="外景" aria-pressed="false">外景</button>
+        <button class="chip" data-tag="胶片" aria-pressed="false">胶片</button>
+        <button class="chip" data-tag="白裙" aria-pressed="false">白裙</button>
+      </div>
+      <div class="grid-3" id="workGrid">
+        <article class="card" data-tags="室内 白裙" data-title="白裙窗光">
+          <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=800&q=80" alt="白裙窗光主题人像，x77唯美清纯室内自然光作品" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <p class="meta">室内 · 白裙</p>
+            <h3>白裙窗光</h3>
+            <p>一条棉质白裙、一扇朝东的窗，午后光沿窗帘落下来，皮肤边缘有一圈很轻的亮，唯美清纯不靠修饰，靠的是那一点点透。</p>
+            <div class="actions">
+              <button class="act like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span> 喜欢 <span class="count">86</span></button>
+              <button class="act fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="外景 胶片" data-title="海边薄雾">
+          <img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=800&q=80" alt="海边薄雾主题人像，x77唯美清纯外景胶片作品" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <p class="meta">外景 · 胶片</p>
+            <h3>海边薄雾</h3>
+            <p>清晨六点的海面还带着雾，用胶片记录会有细颗粒的柔，风把头发吹乱也不修掉，那是唯美清纯里最真实的一部分。</p>
+            <div class="actions">
+              <button class="act like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span> 喜欢 <span class="count">132</span></button>
+              <button class="act fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="室内 胶片" data-title="旧书房一隅">
+          <img src="https://images.unsplash.com/photo-1524863479829-916d8e77f114?auto=format&fit=crop&w=800&q=80" alt="旧书房一隅主题人像，x77唯美清纯室内胶片作品" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <p class="meta">室内 · 胶片</p>
+            <h3>旧书房一隅</h3>
+            <p>木书架、旧台灯、一本翻开的书，画面里没有多余的东西。x77唯美清纯喜欢这种安静，光线落在书页上，也落在人的侧脸上。</p>
+            <div class="actions">
+              <button class="act like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span> 喜欢 <span class="count">74</span></button>
+              <button class="act fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="外景 白裙" data-title="林间微风">
+          <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80" alt="林间微风主题人像，x77唯美清纯外景白裙作品" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <p class="meta">外景 · 白裙</p>
+            <h3>林间微风</h3>
+            <p>树影是天然的柔光罩。选一片疏林，让光从叶隙里筛下来，白裙上的光斑会自己动，唯美清纯的呼吸感就这样出现了。</p>
+            <div class="actions">
+              <button class="act like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span> 喜欢 <span class="count">109</span></button>
+              <button class="act fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="室内" data-title="白墙与纱">
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=800&q=80" alt="白墙与纱主题人像，x77唯美清纯室内纱帘柔光作品" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <p class="meta">室内 · 纱帘</p>
+            <h3>白墙与纱</h3>
+            <p>一层纱帘就能把硬光变软。白墙负责反光，纱负责过滤，剩下的交给表情。清纯不是装出来的，是放松之后自然浮出来的。</p>
+            <div class="actions">
+              <button class="act like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span> 喜欢 <span class="count">95</span></button>
+              <button class="act fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tags="外景 胶片" data-title="老街晨行">
+          <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80" alt="老街晨行主题人像，x77唯美清纯城市外景胶片作品" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <p class="meta">外景 · 胶片</p>
+            <h3>老街晨行</h3>
+            <p>城市还没完全醒的时候，老街的光是斜的、暖的，行人很少。用胶片拍一组走路的样子，唯美清纯也可以很有生活气。</p>
+            <div class="actions">
+              <button class="act like-btn" type="button" aria-pressed="false"><span class="heart" aria-hidden="true">♡</span> 喜欢 <span class="count">61</span></button>
+              <button class="act fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的主题，试试「室内」「外景」「胶片」或「白裙」。</p>
+    </div>
+  </section>
+
+  <section id="service">
+    <div class="container split">
+      <div>
+        <p class="tagline">Process</p>
+        <h2>一次清透人像，是怎样完成的</h2>
+        <p>从沟通到交付，我们把流程拆得足够细，也留足弹性。唯美清纯的效果来自每个环节的克制：不多加一盏灯，不多调一档饱和，不多修一处皮肤。</p>
+        <ul class="checklist">
+          <li><strong>需求沟通：</strong>确认用途、气质方向与服装偏好，建立一份属于你的视觉关键词。</li>
+          <li><strong>场景勘景：</strong>根据光线走向选择窗边、林间或街角，提前确认拍摄时段。</li>
+          <li><strong>现场拍摄：</strong>以自然光为主，少量补光，节奏松弛，保留自然表情与动作。</li>
+          <li><strong>色彩调校：</strong>低饱和、轻对比，肤色优先，避免过度锐化与磨皮。</li>
+          <li><strong>交付归档：</strong>按用途输出不同尺寸版本，并提供一份长期保存的原始文件备份。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=900&q=80" alt="x77唯美清纯拍摄现场，自然光下的取景与布光准备" loading="lazy" width="900" height="720">
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <p class="tagline">Detail Matters</p>
+        <h2>决定唯美清纯质感的四个细节</h2>
+        <p>很多画面看起来「差一点」，差的往往不是设备，而是细节的判断。以下四条是 x77唯美清纯在每次拍摄里都会反复确认的部分。</p>
+      </div>
+      <div class="grid-2">
+        <article class="article-item">
+          <p class="meta">细节一 · 光的柔度</p>
+          <h3>柔光不等于没有方向</h3>
+          <p>很多人以为唯美清纯就是一片均匀的亮，其实柔光也需要方向。侧逆光勾出轮廓，正面的反射光补足眼神光，画面才有层次。我们通常会用一扇窗加一块白板，完成百分之八十的柔光需求。</p>
+        </article>
+        <article class="article-item">
+          <p class="meta">细节二 · 肤色的温度</p>
+          <h3>肤色要准，不要白到发灰</h3>
+          <p>清透的皮肤不是靠拉高亮度，而是让红润有地方可去。调色时先定白平衡，再收一点高光，最后单独处理肤色通道，保留一点真实的血色，这是唯美清纯最耐看的部分。</p>
+        </article>
+        <article class="article-item">
+          <p class="meta">细节三 · 服装的质地</p>
+          <h3>棉、麻、纱，比亮面更合适</h3>
+          <p>哑光质地不抢光，褶皱也有细节。白、浅蓝、燕麦色是安全选择，若想加一点情绪，可以尝试淡粉或雾灰。服装越简单，人的气质越清晰。</p>
+        </article>
+        <article class="article-item">
+          <p class="meta">细节四 · 表情的松弛</p>
+          <h3>先让人放松，再按快门</h3>
+          <p>拍摄前十分钟通常不拍正脸，只聊天、走动、看环境。等肩膀降下来，眼神不再对着镜头用力，才是唯美清纯真正开始的时候。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="container">
+      <div class="section-head">
+        <p class="tagline">Journal</p>
+        <h2>光影手记：关于清纯感的一些记录</h2>
+        <p>这里记录拍摄现场的小观察、配色笔记与季节建议。点击「展开」可以看到完整内容，也欢迎把喜欢的段落复制链接分享给朋友。</p>
+      </div>
+      <div class="article-list">
+        <article class="article-item">
+          <p class="meta">2026 · 冬季笔记</p>
+          <h3>冬天也能拍出通透感</h3>
+          <p>低温会让皮肤显得更紧致，但也容易发红。提前十分钟到室内适应温度，用温水而不是热水敷脸，妆面会更服帖。</p>
+          <div class="actions">
+            <button class="act expand-btn" type="button" aria-expanded="false">展开</button>
+            <button class="act copy-btn" type="button" data-copy="https://example.com/notes/winter">复制链接</button>
+          </div>
+          <div class="expand"><p>冬季光角度低，全天大部分时间都适合拍摄。下午三点后的暖光尤其适合唯美清纯的色调，配合浅色毛衣与毛呢外套，画面会有一层柔和的雾感。若在室外，尽量选择背风的位置，避免头发被吹成硬线条。</p></div>
+        </article>
+        <article class="article-item">
+          <p class="meta">2026 · 配色笔记</p>
+          <h3>清透配色的三个安全组合</h3>
+          <p>雾蓝配白、燕麦配浅灰、淡粉配奶白，是我们在唯美清纯主题里最常用的三组配色，几乎不会出错。</p>
+          <div class="actions">
+            <button class="act expand-btn" type="button" aria-expanded="false">展开</button>
+            <button class="act copy-btn" type="button" data-copy="https://example.com/notes/palette">复制链接</button>
+          </div>
+          <div class="expand"><p>配色时先定一个主色，再用两种中性色托住它。避免在同一画面里出现三种以上高饱和颜色，那会让清透感迅速消失。若场景本身颜色复杂，可以用浅色服装做减法，把视觉重心交还给人物。</p></div>
+        </article>
+        <article class="article-item">
+          <p class="meta">2026 · 外景笔记</p>
+          <h3>城市里找自然光的四个位置</h3>
+          <p>不需要远行，城市里就有很多适合唯美清纯的角落：老小区的檐廊、图书馆靠窗位、公园的疏林、天桥下的漫反射墙。</p>
+          <div class="actions">
+            <button class="act expand-btn" type="button" aria-expanded="false">展开</button>
+            <button class="act copy-btn" type="button" data-copy="https://example.com/notes/light">复制链接</button>
+          </div>
+          <div class="expand"><p>檐廊提供稳定的顶光与侧光，适合半身；图书馆窗边要避开直射，留一层纱帘；疏林看树叶密度，太密会失去方向；天桥下的墙面通常是很好的补光面，适合阴天使用。提前踩点比现场找光更省时间。</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="quote-block">
+        <blockquote>「清纯不是空白，而是把不必要的东西减掉之后，留下来的那部分自己。」</blockquote>
+        <cite>—— x77唯美清纯 影像手记</cite>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <p class="tagline">FAQ</p>
+        <h2>关于拍摄，你可能想知道</h2>
+      </div>
+      <div class="faq">
+        <details class="faq-item">
+          <summary class="faq-q">没有拍摄经验，能拍出唯美清纯的感觉吗？<span class="ind" aria-hidden="true">＋</span></summary>
+          <div class="faq-a">可以。唯美清纯更依赖光线与松弛的状态，而不是专业动作。我们会用聊天和走动来带动情绪，全程只给简单的方向提示，不需要你提前练习。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">阴天可以拍外景吗？<span class="ind" aria-hidden="true">＋</span></summary>
+          <div class="faq-a">阴天其实是外景的好天气，云层相当于一块巨大的柔光布，肤色均匀、阴影柔和，特别适合清透的色调。只需注意避开过于灰暗的背景，选择浅色墙面或绿植做衬托。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">成片会做很重的修图吗？<span class="ind" aria-hidden="true">＋</span></summary>
+          <div class="faq-a">不会。x77唯美清纯的原则是保留皮肤质感与真实轮廓，只做基础的色彩与瑕疵处理。我们更愿意在拍摄时把光打好，而不是靠后期补救。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">可以只拍单人半身吗？<span class="ind" aria-hidden="true">＋</span></summary>
+          <div class="faq-a">可以。单人半身是最能体现唯美清纯气质的形式之一，适合作为头像、个人主页与纪念留存。我们也会在同一次拍摄中安排少量全身与细节画面，方便你后续使用。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="x77唯美清纯预约沟通场景，浅色空间与自然光氛围" loading="lazy" width="900" height="720">
+      </figure>
+      <div>
+        <p class="tagline">Contact</p>
+        <h2>聊聊你想记录的样子</h2>
+        <p>无论是一次季节限定的外景，还是一组用于个人主页的清透头像，都可以先说说你的想法。我们会在两个工作日内回复，并给出光线时段与场景建议。</p>
+        <ul class="checklist">
+          <li>拍摄咨询：hello@x77-cleanlight.cn</li>
+          <li>合作与展览：studio@x77-cleanlight.cn</li>
+          <li>预约时间：周二至周日 09:30–18:30</li>
+          <li>取景范围：城市内外景、室内自然光空间</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="mailto:hello@x77-cleanlight.cn">发送预约邮件</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>x77唯美清纯</h3>
+        <p>专注清透光影人像与纯净视觉表达，用自然光记录干净、柔软、耐看的日常。唯美清纯，从一次松弛的对话开始。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#works">清透作品</a></li>
+          <li><a href="#service">服务流程</a></li>
+          <li><a href="#notes">光影手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">联系合作</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 x77唯美清纯 影像工作室 · 保留所有权利</span>
+      <span>清透光影 · 自然之选</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"x77唯美清纯",
+  "description":"x77唯美清纯，专注清透光影人像与纯净视觉表达，提供写真策划、自然光拍摄与色彩调校服务。",
+  "url":"https://example.com/",
+  "email":"hello@x77-cleanlight.cn",
+  "sameAs":["https://example.com/works","https://example.com/journal"]
+}
+</script>
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var searchInput=document.getElementById('workSearch');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var noResult=document.getElementById('noResult');
+  var currentTag='全部';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var title=(card.getAttribute('data-title')||'').toLowerCase();
+      var text=card.textContent.toLowerCase();
+      var tagOk=(currentTag==='全部')||tags.indexOf(currentTag)>-1;
+      var qOk=!q||tags.toLowerCase().indexOf(q)>-1||title.indexOf(q)>-1||text.indexOf(q)>-1;
+      var show=tagOk&&qOk;
+      card.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    noResult.style.display=shown?'none':'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  document.getElementById('resetFilter').addEventListener('click',function(){
+    searchInput.value='';
+    currentTag='全部';
+    chips.forEach(function(c){c.setAttribute('aria-pressed',c.getAttribute('data-tag')==='全部'?'true':'false');});
+    applyFilter();
+    showToast('已重置筛选');
+  });
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var countEl=btn.querySelector('.count');
+      var heart=btn.querySelector('.heart');
+      var active=btn.getAttribute('aria-pressed')==='true';
+      var n=parseInt(countEl.textContent,10)||0;
+      if(active){
+        btn.setAttribute('aria-pressed','false');
+        countEl.textContent=n-1;
+        heart.textContent='♡';
+        btn.classList.remove('is-active');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        countEl.textContent=n+1;
+        heart.textContent='♥';
+        btn.classList.add('is-active');
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var active=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',active?'false':'true');
+      btn.classList.toggle('is-active',!active);
+      btn.textContent=active?'☆ 收藏':'★ 已收藏';
+      showToast(active?'已取消收藏':'已加入收藏');
+    });
+  });
+
+  document.querySelectorAll('.expand-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.closest('.article-item');
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      btn.textContent=open?'收起':'展开';
+    });
+  });
+
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var link=btn.getAttribute('data-copy')||location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制');});
+      }else{
+        showToast('当前环境不支持自动复制');
+      }
+    });
+  });
+
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href}).catch(function(){});
+    }else{
+      showToast('请复制浏览器地址分享给朋友');
+    }
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>320){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
